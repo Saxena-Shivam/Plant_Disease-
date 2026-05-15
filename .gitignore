@@ -1,0 +1,51 @@
+# Ignore local dataset folder (do not push large datasets)
+input/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Model checkpoints and large artifacts
+# Remove these lines if you explicitly want to commit model files into git
+*.pth
+*.pt
+model_weights/
+
+# Archives and packages
+*.zip
+*.tar.gz
+*.gz
+
+# Docker
+docker-compose.override.yml
+
+# Wheels / build
+pip-wheel-metadata/
+
+# macOS
+.Spotlight-V100
+.DocumentRevisions-V100
+
+"input/" 
